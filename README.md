@@ -1,2 +1,3 @@
-# UnityVec
+# UnityVectors
 
+Open Assets/Scenes/SampleScene
